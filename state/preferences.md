@@ -12,7 +12,7 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 - Fläskytterfilé i krämig sås (ICA: klyftpotatis, soja, timjan — utan småtomater)
 
 ## Ogillar
-- _(fylls i allt eftersom)_
+- Linssoppa, tonfiskpasta och Flygande Jakob — har aldrig ätits, ska inte föreslås
 
 ## Begränsningar
 - _(allergier, diet, "inte för kryddigt", max tillagningstid, etc.)_
@@ -24,6 +24,7 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 - Lagar oftast kycklingrätter på 1 kg (dubbel sats, matlådor)
 
 ## Senaste lärdomar
+- 2026-11-29: Tog bort linssoppa, tonfiskpasta och Flygande Jakob — har aldrig ätits
 - 2026-11-29: Fläskytterfilé i krämig sås ska vara utan småtomater
 - 2026-11-15: Vill ha fläskytterfilé i krämig sås från ICA
 - 2026-11-15: Vill ha krämig lövbiffsgryta från ICA
@@ -31,4 +32,3 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 - 2026-11-02: Gillade tacogratäng
 - 2026-10-12: Vill ha köttfärslimpa — dubbel sats (1 kg färs)
 - 2026-10-12: Planerar lax med hollandaise och korvstroganoff; vill ha helt nya receptförslag
-- 2026-10-11: Lagade och gillade pasta Alfredo med kyckling; dubbel sats (1 kg kyckling)

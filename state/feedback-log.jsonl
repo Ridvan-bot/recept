@@ -11,3 +11,6 @@
 {"ts":"2026-10-12T18:01:00Z","recipe":"recipes/vardagsmat/kottfarslimpa.md","signal":"note","note":"dubbla receptet till 1 kg färs","source":"slack"}
 {"ts":"2026-11-02T20:05:00+01:00","recipe":"recipes/vardagsmat/tacogratang.md","signal":"thumbs_up","note":"gillade tacogratäng","source":"agent"}
 {"ts":"2026-11-29T16:00:00+01:00","recipe":"recipes/vardagsmat/flaskytterfile-kramig-sas.md","signal":"note","note":"ta bort småtomater ur receptet","source":"agent"}
+{"ts":"2026-11-29T19:53:00+01:00","recipe":"recipes/vardagsmat/linssoppa.md","signal":"note","note":"har aldrig ätits — ta bort från korpusen","source":"agent"}
+{"ts":"2026-11-29T19:53:00+01:00","recipe":"recipes/vardagsmat/tonfiskpasta.md","signal":"note","note":"har aldrig ätits (nämndes som tonfisksallad) — ta bort från korpusen","source":"agent"}
+{"ts":"2026-11-29T19:54:00+01:00","recipe":"recipes/vardagsmat/flygande-jakob.md","signal":"note","note":"ta bort från korpusen","source":"agent"}
