@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-15",
+  "updated": "2026-11-29",
   "recipes": {
     "recipes/vardagsmat/pizzabullar.md": {
       "title": "Pizzabullar",
@@ -123,7 +123,7 @@
       "liked": 6
     },
     "recipes/vardagsmat/flaskytterfile-kramig-sas.md": {
-      "title": "Fläskytterfilé i krämig sås och tomat",
+      "title": "Fläskytterfilé i krämig sås",
       "cooked": 0,
       "liked": 0
     },
