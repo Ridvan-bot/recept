@@ -37,13 +37,23 @@
       "cooked": 0,
       "liked": 1
     },
-    "recipes/vardagsmat/flygande-jakob.md": {
-      "title": "Flygande Jakob",
+    "recipes/vardagsmat/lasagne-pronto.md": {
+      "title": "Lasagne pronto",
       "cooked": 0,
       "liked": 0
     },
-    "recipes/vardagsmat/lasagne-pronto.md": {
-      "title": "Lasagne pronto",
+    "recipes/vardagsmat/lasagnette.md": {
+      "title": "Lasagnette (Knorr)",
+      "cooked": 0,
+      "liked": 0
+    },
+    "recipes/vardagsmat/snabblasagne.md": {
+      "title": "Snabblasagne",
+      "cooked": 0,
+      "liked": 0
+    },
+    "recipes/vardagsmat/gryta-med-bonor-chorizo-och-farskost.md": {
+      "title": "Gryta med bönor, chorizo och färskost",
       "cooked": 0,
       "liked": 0
     },
@@ -156,16 +166,6 @@
       "title": "Kotlett med tzatziki",
       "cooked": 0,
       "liked": 0
-    },
-    "recipes/vardagsmat/linssoppa.md": {
-      "title": "Linssoppa",
-      "cooked": 3,
-      "liked": 2
-    },
-    "recipes/vardagsmat/tonfiskpasta.md": {
-      "title": "Tonfiskpasta",
-      "cooked": 3,
-      "liked": 2
     },
     "recipes/bakverk/chokladbollar.md": {
       "title": "Chokladbollar",
