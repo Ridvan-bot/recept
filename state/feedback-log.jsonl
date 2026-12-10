@@ -16,3 +16,4 @@
 {"ts":"2026-11-29T19:54:00+01:00","recipe":"recipes/vardagsmat/flygande-jakob.md","signal":"note","note":"ta bort från korpusen","source":"agent"}
 {"ts":"2026-11-29T19:57:00+01:00","recipe":"recipes/vardagsmat/snabblasagne.md","signal":"note","note":"vill ha ICA snabblasagne","source":"agent"}
 {"ts":"2026-11-29T19:57:00+01:00","recipe":"recipes/vardagsmat/gryta-med-bonor-chorizo-och-farskost.md","signal":"note","note":"vill ha ICA gryta med bönor, chorizo och färskost","source":"agent"}
+{"ts":"2026-12-10T16:20:00+01:00","recipe":"recipes/vardagsmat/tacos.md","signal":"note","note":"uppdatera receptet: 1 kg färs, ingen lök, inga hårda bröd, avokado 3-pack, 3-pack tacokrydda, 5 dl crème fraiche","source":"agent"}
