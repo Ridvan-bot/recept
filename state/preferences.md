@@ -4,6 +4,7 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 
 ## Gillar
 - Svensk husmanskost och enkla vardagsrätter (färs, korv, pasta, kyckling, fisk)
+- Tacos med mjuka bröd, 1 kg färs, avokado och mycket crème fraiche — utan lök och utan hårda bröd
 - Frysta genvägar när det går snabbt (pytt, potatisbullar, fiskpinnar, fiskgratäng från Garant)
 - Pasta Alfredo med kyckling (Arla: syrad grädde, timjan, ärter)
 - Köttfärslimpa (vill laga)
@@ -23,9 +24,10 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 - Föredrar vardagsmat som går att laga utan för mycket disk
 - Uppskattar tydliga recept med få steg
 - Ofta klassiska tillbehör: potatis, ris, lingon, remoulad/hollandaise/bearnaise
-- Lagar oftast kycklingrätter på 1 kg (dubbel sats, matlådor)
+- Lagar oftast kycklingrätter och färs (tacos, köttfärslimpa) på 1 kg (dubbel sats, matlådor)
 
 ## Senaste lärdomar
+- 2026-12-10: Tacos ska vara 1 kg färs, 3-pack tacokrydda, 3-pack avokado, 5 dl crème fraiche — inga hårda bröd och ingen lök
 - 2026-11-29: Vill ha snabblasagne och gryta med bönor, chorizo och färskost från ICA
 - 2026-11-29: Tog bort linssoppa, tonfiskpasta och Flygande Jakob — har aldrig ätits
 - 2026-11-29: Fläskytterfilé i krämig sås ska vara utan småtomater
@@ -33,4 +35,3 @@ Smakprofil för hushållet. Uppdateras när vi ger feedback på receptförslag.
 - 2026-11-15: Vill ha krämig lövbiffsgryta från ICA
 - 2026-11-15: Vill ha fiskgratäng — helt färdig från Garant
 - 2026-11-02: Gillade tacogratäng
-- 2026-10-12: Vill ha köttfärslimpa — dubbel sats (1 kg färs)
