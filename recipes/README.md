@@ -5,6 +5,7 @@ Alla recept ligger under `recipes/<kategori>/` som Markdown.
 ## Kategorier
 - `vardagsmat/` — middagar för vanliga dagar (även snabba rätter)
 - `bakverk/` — fika och bak
+- `jul/` — julmat och högtidsdukning
 
 ## Lägga till nytt recept
 1. Kopiera `templates/recept.md`

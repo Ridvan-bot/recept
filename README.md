@@ -10,7 +10,7 @@ Webben (mobil först) ligger på [recept-six.vercel.app](https://recept-six.verc
 app/              # Next.js-frontend (mobil)
 components/       # UI för lista, förslag och receptvy
 lib/              # Läser recipes/ och state/ vid build
-recipes/          # Receptkorpus (vardagsmat, bakverk)
+recipes/          # Receptkorpus (vardagsmat, bakverk, jul)
 state/            # Preferenser, feedback, popularity, denylist
 templates/        # Mall för nya recept
 .cursor/skills/   # Skills: föreslå, registrera feedback, lista vanliga
