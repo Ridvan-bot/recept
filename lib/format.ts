@@ -9,6 +9,7 @@ export const EFFORT_LABEL: Record<Effort, string> = {
 export const CATEGORY_LABEL: Record<string, string> = {
   vardagsmat: "Vardagsmat",
   bakverk: "Bakverk",
+  jul: "Jul",
 };
 
 export function categoryLabel(category: string): string {

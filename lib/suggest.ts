@@ -22,7 +22,9 @@ export function suggestRecipes(
   denylist: Denylist,
   random: () => number = Math.random,
 ): Suggestion | null {
-  const pool = recipes.filter((recipe) => recipe.category !== "bakverk" && !isDenied(recipe, denylist));
+  const pool = recipes.filter(
+    (recipe) => recipe.category !== "bakverk" && recipe.category !== "jul" && !isDenied(recipe, denylist),
+  );
   if (pool.length === 0) return null;
 
   const main = weightedPick(pool, random);

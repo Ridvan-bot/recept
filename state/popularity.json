@@ -176,6 +176,11 @@
       "title": "Chokladbollar",
       "cooked": 2,
       "liked": 4
+    },
+    "recipes/jul/litet-julbord.md": {
+      "title": "Litet julbord",
+      "cooked": 0,
+      "liked": 0
     }
   }
 }
